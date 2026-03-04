@@ -1,0 +1,19 @@
+info:
+  name: 13th Feb Info [geojson]
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: https://prd.nswws.api.metoffice.gov.uk/v1.0/objects/issued/e016aeca-a8e1-4ebe-a048-b034d6a58087/
+  auth:
+    type: apikey
+    key: X-Api-Key
+    value: lvHGq5y6pg8nlEfBN8ikhaja3YyhfdA05kgFcrf1
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,23 @@
+opencollection: 1.0.0
+
+info:
+  name: Southern Water on Live
+
+request:
+  auth:
+    type: basic
+    username: "{{south-user}}"
+    password: "{{south-pw}}"
+  variables:
+    - name: hosting-context
+      value: http://service.mapolitical.com/newcator
+    - name: south-user
+      value: tractivitynortherngas
+    - name: south-pw
+      value: sagnrehtronytivitcart35
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

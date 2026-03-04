@@ -1,0 +1,15 @@
+info:
+  name: Boundary List (Drawn)
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{hosting-context}}/webservices/geospatial/list/boundary"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

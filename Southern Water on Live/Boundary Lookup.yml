@@ -1,0 +1,19 @@
+info:
+  name: Boundary Lookup
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{hosting-context}}/webservices/report/boundary/C224_D_20250612134736?outputType=json"
+  params:
+    - name: outputType
+      value: json
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
