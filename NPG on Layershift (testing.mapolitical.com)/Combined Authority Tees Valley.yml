@@ -1,0 +1,22 @@
+info:
+  name: Combined Authority Tees Valley
+  type: http
+  seq: 41
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/report/data/combinedAuthority?organisation=E47000006&outputType=json
+  params:
+    - name: organisation
+      value: E47000006
+      type: query
+    - name: outputType
+      value: json
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

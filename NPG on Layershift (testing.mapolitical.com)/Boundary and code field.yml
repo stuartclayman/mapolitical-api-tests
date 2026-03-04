@@ -1,0 +1,25 @@
+info:
+  name: Boundary and code field
+  type: http
+  seq: 37
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/report/boundary/C206_D_20221209111118?outputType=json&officerPositions=Chief Executive,Chief Planning Officer&councillorPositions=Chairman Highways
+  params:
+    - name: outputType
+      value: json
+      type: query
+    - name: officerPositions
+      value: Chief Executive,Chief Planning Officer
+      type: query
+    - name: councillorPositions
+      value: Chairman Highways
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

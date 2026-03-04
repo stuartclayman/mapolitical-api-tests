@@ -1,0 +1,19 @@
+info:
+  name: Postcode Report
+  type: http
+  seq: 43
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/report/postcode/HU179BA?outputType=json
+  params:
+    - name: outputType
+      value: json
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,19 @@
+info:
+  name: Boundary List (Client)
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/geospatial/list/boundary?show=client
+  params:
+    - name: show
+      value: client
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

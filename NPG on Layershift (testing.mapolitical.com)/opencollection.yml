@@ -1,0 +1,25 @@
+opencollection: 1.0.0
+
+info:
+  name: NPG on Layershift (testing.mapolitical.com)
+
+request:
+  auth:
+    type: basic
+    username: "{{npg-user}}"
+    password: "{{npg-pw}}"
+  variables:
+    - name: npg-pw
+      value: tsetdirgrewopnrehtronelcaro25
+    - name: npg-user
+      value: oraclenorthernpowergridtest
+
+docs:
+  content: Don't forget to add client.hasKeyPositionAPI
+  type: text/markdown
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

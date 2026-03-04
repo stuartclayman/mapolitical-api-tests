@@ -1,0 +1,25 @@
+info:
+  name: Combined Authority Report_1
+  type: http
+  seq: 42
+
+http:
+  method: GET
+  url: https://testing.mapolitical.com/newcator/webservices/report/data/combinedAuthority?category=Northern Powergrid NPG All&outputType=json&field=code
+  params:
+    - name: category
+      value: Northern Powergrid NPG All
+      type: query
+    - name: outputType
+      value: json
+      type: query
+    - name: field
+      value: code
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,15 @@
+info:
+  name: Councillor Positions List
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: https://testing.mapolitical.com/newcator/webservices/info/positions/councillor
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

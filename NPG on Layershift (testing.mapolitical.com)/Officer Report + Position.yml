@@ -1,0 +1,25 @@
+info:
+  name: Officer Report + Position
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/report/data/officer?category=Northern Powergrid NPG Humber&outputType=json&officerPositions=Traffic Manager,Chief Executive
+  params:
+    - name: category
+      value: Northern Powergrid NPG Humber
+      type: query
+    - name: outputType
+      value: json
+      type: query
+    - name: officerPositions
+      value: Traffic Manager,Chief Executive
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

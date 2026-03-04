@@ -1,0 +1,37 @@
+info:
+  name: POST GeoJSON (CSV) Haconby Copy
+  type: http
+  seq: 16
+
+http:
+  method: POST
+  url: "{{hosting-context}}/webservices/report/boundary/?outputType=csv&geojson=%7B%22type%22%3A%22GeometryCollection%22%2C%22geometries%22%3A%5B%7B%22type%22%3A%22Polygon%22%2C%22coordinates%22%3A%5B%5B%5B-0.37878887%2C52.80771505%5D%2C%5B-0.37595179%2C52.81516837%5D%2C%5B-0.36768325%2C52.81691664%5D%2C%5B-0.35399603%2C52.8177284%5D%2C%5B-0.35244033%2C52.81555355%5D%2C%5B-0.35989451%2C52.80412585%5D%2C%5B-0.36132946%2C52.79946526%5D%2C%5B-0.3779011%2C52.79713693%5D%2C%5B-0.38735463%2C52.79769728%5D%2C%5B-0.39540456%2C52.79920055%5D%2C%5B-0.39635146%2C52.80340228%5D%2C%5B-0.39491372%2C52.80591938%5D%2C%5B-0.38343996%2C52.80736717%5D%2C%5B-0.37878887%2C52.80771505%5D%5D%5D%7D%5D%7D%0A&name&save=true"
+  params:
+    - name: outputType
+      value: csv
+      type: query
+      description: csv / json / xml
+    - name: geojson
+      value: "%7B%22type%22%3A%22GeometryCollection%22%2C%22geometries%22%3A%5B%7B%22type%22%3A%22Polygon%22%2C%22coordinates%22%3A%5B%5B%5B-0.37878887%2C52.80771505%5D%2C%5B-0.37595179%2C52.81516837%5D%2C%5B-0.36768325%2C52.81691664%5D%2C%5B-0.35399603%2C52.8177284%5D%2C%5B-0.35244033%2C52.81555355%5D%2C%5B-0.35989451%2C52.80412585%5D%2C%5B-0.36132946%2C52.79946526%5D%2C%5B-0.3779011%2C52.79713693%5D%2C%5B-0.38735463%2C52.79769728%5D%2C%5B-0.39540456%2C52.79920055%5D%2C%5B-0.39635146%2C52.80340228%5D%2C%5B-0.39491372%2C52.80591938%5D%2C%5B-0.38343996%2C52.80736717%5D%2C%5B-0.37878887%2C52.80771505%5D%5D%5D%7D%5D%7D%0A"
+      type: query
+      description: URL encoded version of Haconby
+    - name: name
+      value: ""
+      type: query
+      description: Not needed if save == false
+    - name: ""
+      value: ""
+      type: query
+      disabled: true
+    - name: save
+      value: "true"
+      type: query
+  body:
+    type: form-urlencoded
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

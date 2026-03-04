@@ -1,0 +1,15 @@
+info:
+  name: All Postcodes (CM1 2)
+  type: http
+  seq: 14
+
+http:
+  method: GET
+  url: "{{hosting-context}}/webservices/geodata/postcode/UK/sector/CM1_2"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

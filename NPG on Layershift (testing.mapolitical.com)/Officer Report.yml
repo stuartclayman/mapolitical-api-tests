@@ -1,0 +1,25 @@
+info:
+  name: Officer Report
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: https://testing.mapolitical.com/newcator/webservices/report/data/officer?council=E07000137&field=code&outputType=json
+  params:
+    - name: council
+      value: E07000137
+      type: query
+    - name: field
+      value: code
+      type: query
+    - name: outputType
+      value: json
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

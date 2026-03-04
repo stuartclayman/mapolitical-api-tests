@@ -1,0 +1,22 @@
+info:
+  name: Councillor Report ID Codes
+  type: http
+  seq: 13
+
+http:
+  method: GET
+  url: https://testing.mapolitical.com/newcator/webservices/report/data/councillor?category=Northern Powergrid NPG All&field=code
+  params:
+    - name: category
+      value: Northern Powergrid NPG All
+      type: query
+    - name: field
+      value: code
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

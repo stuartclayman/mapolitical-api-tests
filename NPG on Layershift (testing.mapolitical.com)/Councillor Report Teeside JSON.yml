@@ -1,0 +1,22 @@
+info:
+  name: Councillor Report Teeside JSON
+  type: http
+  seq: 17
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/report/data/councillor?category=Northern Powergrid NPG Teeside&outputType=json
+  params:
+    - name: category
+      value: Northern Powergrid NPG Teeside
+      type: query
+    - name: outputType
+      value: json
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

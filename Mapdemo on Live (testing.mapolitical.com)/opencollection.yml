@@ -1,0 +1,25 @@
+opencollection: 1.0.0
+
+info:
+  name: Mapdemo on Live (testing.mapolitical.com)
+
+request:
+  auth:
+    type: basic
+    username: "{{mapdemo-user}}"
+    password: "{{mapdemo-pw}}"
+  variables:
+    - name: mapdemo-pw
+      value: mapdemo1
+    - name: mapdemo-user
+      value: mapdemo
+    - name: hosting
+      value: service.mapolitical.com
+    - name: hosting-context
+      value: https://service.mapolitical.com/newcator
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

@@ -1,0 +1,15 @@
+info:
+  name: Postcode Districts (CM)
+  type: http
+  seq: 12
+
+http:
+  method: GET
+  url: "{{hosting-context}}/webservices/geodata/postcode/UK/area/CM"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

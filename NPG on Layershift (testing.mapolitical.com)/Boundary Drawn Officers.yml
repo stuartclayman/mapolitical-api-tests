@@ -1,0 +1,22 @@
+info:
+  name: Boundary Drawn Officers
+  type: http
+  seq: 28
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/report/boundary/C206_D_20221209111118?officerPositions=Chief Executive&outputType=json
+  params:
+    - name: officerPositions
+      value: Chief Executive
+      type: query
+    - name: outputType
+      value: json
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,28 @@
+info:
+  name: Aggregation 3274 Officers Councillors Stakeholders
+  type: http
+  seq: 35
+
+http:
+  method: GET
+  url: http://testing.mapolitical.com/newcator/webservices/report/aggregation/3274?outputType=json&officerPositions=Chief Executive,Chief Planning Officer&councillorPositions=Chairman Highways&stakeholders=true
+  params:
+    - name: outputType
+      value: json
+      type: query
+    - name: officerPositions
+      value: Chief Executive,Chief Planning Officer
+      type: query
+    - name: councillorPositions
+      value: Chairman Highways
+      type: query
+    - name: stakeholders
+      value: "true"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
